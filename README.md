@@ -1,7 +1,13 @@
+<p align="center">
+  <a href="https://ferz.ai">
+    <img src="assets/ferz-inc-logo.png" alt="FERZ, Inc." width="360">
+  </a>
+</p>
+
 # Five Tests Standard (5TS) - Verifiable AI Governance
 
 **Release:** v1.2.2 (repository) | **Specification:** v1.2.0 | **Conformance bundle:** v1.0.2  
-**Steward:** FERZ, Inc.  
+**Steward:** [FERZ, Inc.](https://ferz.ai)  
 **License:** CC BY-NC-ND 4.0 (specification/docs), MIT (schemas/examples/tools/test vectors)
 
 > **A conformance layer for verifiable AI governance**  
