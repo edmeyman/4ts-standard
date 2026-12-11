@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ferz.ai">
-    <img src="assets/ferz-inc-logo.png" alt="FERZ, Inc." width="360">
+    <img src="assets/ferz-logo.svg" alt="FERZ" width="300">
   </a>
 </p>
 
